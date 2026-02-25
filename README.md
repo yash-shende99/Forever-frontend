@@ -59,3 +59,5 @@ Open your web browser and go to the link provided by the frontend terminal (e.g.
 * **Frontend:** Next.js 14, React 18, Tailwind CSS, Recharts, react-globe.gl
 * **Backend:** Python 3, Flask, Flask-CORS
 * **Machine Learning & Physics:** Scikit-Learn (Random Forest), NumPy, SHAP (Explainable AI), Iterative Tsiolkovsky Equation formulas.
+
+<!-- update 2411 -->
