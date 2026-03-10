@@ -1,0 +1,1001 @@
+Rocket_Name,Payload_Weight_kg,Orbit_Type,Launch_Site,Mission_Category,Fuel_Tons,Launch_Success
+Falcon 9,1861,LEO,Satish Dhawan Space Centre,Surveillance,488.829471490443,1
+Ariane 5,6642,LEO,Kennedy Space Center,Commercial,822.062870934952,1
+Falcon 9,4139,DeepSpace,Satish Dhawan Space Centre,Scientific,1233.709265847124,1
+Atlas V,2362,SSO,Satish Dhawan Space Centre,Surveillance,420.7242881424037,1
+Atlas V,3941,GEO,Kennedy Space Center,Commercial,786.1847997208686,1
+Ariane 5,4648,GEO,Guiana Space Centre,Commercial,1056.2148847053934,1
+Falcon 9,2432,SSO,Vandenberg Space Force Base,Surveillance,530.2434000255143,1
+Atlas V,2799,LEO,Vandenberg Space Force Base,Surveillance,444.29440477374146,1
+Ariane 5,3690,GEO,Kennedy Space Center,Commercial,947.9964653862802,1
+Falcon 9,729,MEO,Kennedy Space Center,Scientific,447.59204900274784,1
+Ariane 5,5277,GEO,Kennedy Space Center,Commercial,1132.75584610347,1
+Falcon 9,4795,GEO,Guiana Space Centre,Commercial,989.7383123272748,1
+Atlas V,2734,SSO,Vandenberg Space Force Base,Surveillance,452.1143301267454,1
+Ariane 5,3449,LEO,Kennedy Space Center,Commercial,660.3967658739768,1
+Falcon 9,2874,LEO,Satish Dhawan Space Centre,Scientific,549.1890936267914,1
+Ariane 5,5525,GEO,Guiana Space Centre,Commercial,1167.3916399502602,1
+Falcon 9,863,SSO,Satish Dhawan Space Centre,Surveillance,447.029694515239,1
+PSLV,2859,DeepSpace,Satish Dhawan Space Centre,Scientific,773.8909427459824,1
+Atlas V,4502,MEO,Kennedy Space Center,Commercial,632.2805006951422,1
+PSLV,3719,DeepSpace,Vandenberg Space Force Base,Scientific,948.6833752868445,1
+Atlas V,6550,GEO,Guiana Space Centre,Commercial,1113.1044154190338,1
+Falcon 9,5555,MEO,Guiana Space Centre,Commercial,818.6115107497423,1
+Falcon 9,3236,MEO,Guiana Space Centre,Commercial,633.0367468639568,1
+Atlas V,3723,MEO,Satish Dhawan Space Centre,Scientific,570.3660166212314,1
+Ariane 5,4439,GEO,Kennedy Space Center,Commercial,1033.723004469544,1
+Falcon 9,6414,GEO,Guiana Space Centre,Commercial,1193.0635768340512,1
+Falcon 9,3649,GEO,Kennedy Space Center,Commercial,863.9838244229529,1
+Ariane 5,6674,LEO,Kennedy Space Center,Commercial,807.2182017065273,1
+Falcon 9,2214,MEO,Guiana Space Centre,Commercial,569.4690240578766,1
+Falcon 9,4617,GEO,Guiana Space Centre,Commercial,979.4458603752718,1
+Atlas V,5777,GEO,Kennedy Space Center,Commercial,1023.4571906880276,1
+Ariane 5,5540,GEO,Kennedy Space Center,Commercial,1176.4611143061863,1
+PSLV,1458,SSO,Kennedy Space Center,Surveillance,275.73940523770347,1
+Atlas V,2540,LEO,Kennedy Space Center,Commercial,419.5290461863299,1
+PSLV,1510,SSO,Satish Dhawan Space Centre,Surveillance,282.51044823762953,1
+Atlas V,3698,LEO,Kennedy Space Center,Commercial,489.01535105989234,1
+PSLV,564,SSO,Satish Dhawan Space Centre,Surveillance,229.26401370084955,1
+Falcon 9,543,LEO,Kennedy Space Center,Surveillance,422.76759776172776,1
+Ariane 5,2023,GEO,Kennedy Space Center,Commercial,735.5715131906812,1
+Ariane 5,4201,GEO,Guiana Space Centre,Commercial,1010.5573836074523,1
+PSLV,2536,SSO,Vandenberg Space Force Base,Surveillance,338.9272384386879,1
+Falcon 9,3682,GEO,Kennedy Space Center,Commercial,855.0446492322536,1
+Atlas V,1092,LEO,Vandenberg Space Force Base,Surveillance,347.8941065173377,1
+Delta IV Heavy,3834,MEO,Vandenberg Space Force Base,Scientific,983.9315818092175,1
+Delta IV Heavy,3735,DeepSpace,Mahia Peninsula,Scientific,1444.5881957091392,1
+Atlas V,3157,MEO,Kennedy Space Center,Commercial,531.9379425769782,1
+Atlas V,3942,GEO,Guiana Space Centre,Commercial,801.3948402532685,1
+Ariane 5,2802,GEO,Guiana Space Centre,Commercial,822.1035594995418,1
+Falcon 9,4181,DeepSpace,Satish Dhawan Space Centre,Scientific,1241.021534437082,1
+Atlas V,3626,GEO,Guiana Space Centre,Commercial,744.3019200329481,1
+PSLV,2933,SSO,Kennedy Space Center,Surveillance,370.3335137456386,1
+Ariane 5,2455,LEO,Guiana Space Centre,Commercial,592.8071660889614,1
+Ariane 5,5557,GEO,Kennedy Space Center,Commercial,1179.108673437801,1
+Falcon 9,2488,GEO,Kennedy Space Center,Commercial,704.9661205127793,1
+Atlas V,3888,GEO,Guiana Space Centre,Commercial,781.0233902439735,1
+Falcon 9,6947,MEO,Kennedy Space Center,Commercial,915.8671147672164,1
+Atlas V,943,SSO,Kennedy Space Center,Surveillance,352.94103839338095,1
+Ariane 5,3810,GEO,Kennedy Space Center,Commercial,960.0396707773855,1
+Ariane 5,5779,GEO,Guiana Space Centre,Commercial,1193.0428440575406,1
+Atlas V,6672,MEO,Kennedy Space Center,Commercial,796.5412823401359,1
+Falcon 9,544,SSO,Satish Dhawan Space Centre,Surveillance,428.4306383363911,1
+Atlas V,1324,SSO,Kennedy Space Center,Surveillance,371.00506590386675,1
+PSLV,2668,LEO,Satish Dhawan Space Centre,Surveillance,327.4394781818246,1
+Atlas V,1739,SSO,Vandenberg Space Force Base,Surveillance,401.5179765057788,1
+Falcon 9,2423,LEO,Satish Dhawan Space Centre,Surveillance,514.0565215664343,1
+Falcon 9,4196,MEO,Mahia Peninsula,Scientific,710.6976221073344,1
+Ariane 5,3096,GEO,Guiana Space Centre,Commercial,876.2874003148709,1
+Atlas V,2432,LEO,Guiana Space Centre,Scientific,419.5639160392728,1
+Delta IV Heavy,662,MEO,Mahia Peninsula,Scientific,755.5326594548965,1
+Falcon 9,3449,GEO,Guiana Space Centre,Commercial,832.0891190424924,1
+Atlas V,1079,SSO,Vandenberg Space Force Base,Surveillance,352.8146295014289,1
+Ariane 5,5569,GEO,Kennedy Space Center,Commercial,1173.7759767218588,1
+Falcon 9,5466,GEO,Guiana Space Centre,Commercial,1087.5721218675753,1
+Falcon 9,2008,LEO,Vandenberg Space Force Base,Surveillance,492.3331930421494,1
+Ariane 5,3650,LEO,Guiana Space Centre,Commercial,660.9642058953125,1
+Falcon 9,219,LEO,Kennedy Space Center,Scientific,415.9250120697036,1
+Atlas V,1253,LEO,Vandenberg Space Force Base,Surveillance,362.0620125341469,1
+Atlas V,546,SSO,Vandenberg Space Force Base,Surveillance,330.94762665701705,1
+Atlas V,4012,GEO,Kennedy Space Center,Commercial,793.8574989073328,1
+Delta IV Heavy,2413,DeepSpace,Mahia Peninsula,Scientific,1172.6250449042334,1
+Falcon 9,6491,GEO,Guiana Space Centre,Commercial,1213.851986158695,1
+Falcon 9,2730,GEO,Kennedy Space Center,Commercial,747.586750059032,1
+Falcon 9,5160,MEO,Guiana Space Centre,Commercial,777.044648614014,1
+Atlas V,3999,GEO,Kennedy Space Center,Commercial,798.0885607315748,1
+Atlas V,5288,GEO,Kennedy Space Center,Commercial,965.5229020000282,1
+Ariane 5,4118,LEO,Guiana Space Centre,Commercial,687.4213877071019,1
+Delta IV Heavy,3842,DeepSpace,Kennedy Space Center,Scientific,1459.4724670610588,1
+Falcon 9,6143,GEO,Guiana Space Centre,Commercial,1177.376648215613,1
+Falcon 9,1409,LEO,Kennedy Space Center,Surveillance,479.3113082737614,1
+Ariane 5,6787,LEO,Kennedy Space Center,Commercial,823.342712425058,1
+Ariane 5,3768,GEO,Guiana Space Centre,Commercial,952.0246484057883,1
+Atlas V,1189,MEO,Vandenberg Space Force Base,Scientific,391.2498093904236,1
+Falcon 9,2941,SSO,Satish Dhawan Space Centre,Surveillance,554.8055585740051,1
+Ariane 5,4809,GEO,Guiana Space Centre,Commercial,1083.0347037345632,1
+Falcon 9,4628,LEO,Kennedy Space Center,Scientific,624.0850241571843,1
+Atlas V,2246,LEO,Vandenberg Space Force Base,Surveillance,408.5476880221894,1
+Ariane 5,5303,LEO,Kennedy Space Center,Commercial,738.7208536177591,1
+Atlas V,2507,GEO,Guiana Space Centre,Commercial,604.4806737848161,1
+Atlas V,790,LEO,Kennedy Space Center,Surveillance,336.19373056110595,1
+PSLV,1675,LEO,Vandenberg Space Force Base,Surveillance,282.6104695113865,1
+Atlas V,2027,SSO,Vandenberg Space Force Base,Surveillance,417.8023780300758,1
+Falcon 9,2960,MEO,Kennedy Space Center,Scientific,612.7719399495395,1
+Atlas V,3222,GEO,Guiana Space Centre,Commercial,707.9531963247915,1
+Falcon 9,2024,DeepSpace,Kennedy Space Center,Scientific,810.3373560991623,1
+Ariane 5,5962,GEO,Guiana Space Centre,Commercial,1230.5199896257568,1
+Falcon 9,3626,GEO,Guiana Space Centre,Commercial,855.6077339090095,1
+Atlas V,5431,MEO,Kennedy Space Center,Commercial,710.8333278679229,1
+Delta IV Heavy,330,LEO,Vandenberg Space Force Base,Scientific,712.2482094044285,1
+Ariane 5,5222,GEO,Kennedy Space Center,Commercial,1136.4114196306953,1
+Falcon 9,1231,LEO,Vandenberg Space Force Base,Surveillance,455.7311942808544,1
+Ariane 5,4095,GEO,Kennedy Space Center,Commercial,986.210543400383,1
+Ariane 5,4367,MEO,Guiana Space Centre,Commercial,812.0702686842467,1
+PSLV,314,MEO,Satish Dhawan Space Centre,Scientific,224.06298451576419,1
+Atlas V,1273,SSO,Satish Dhawan Space Centre,Surveillance,361.02237947268685,1
+Falcon 9,2024,DeepSpace,Vandenberg Space Force Base,Scientific,795.6486268792289,1
+PSLV,368,SSO,Vandenberg Space Force Base,Surveillance,210.8678975249984,1
+Atlas V,5916,LEO,Kennedy Space Center,Commercial,587.8018490061964,1
+Atlas V,1208,SSO,Vandenberg Space Force Base,Surveillance,372.097830849168,1
+Atlas V,3876,MEO,Mahia Peninsula,Scientific,595.5158556847184,1
+Atlas V,737,SSO,Satish Dhawan Space Centre,Surveillance,344.01662612578974,1
+Atlas V,3797,GEO,Guiana Space Centre,Commercial,779.3298936133992,1
+Ariane 5,5541,GEO,Guiana Space Centre,Commercial,1167.7250590945703,1
+Falcon 9,3901,GEO,Guiana Space Centre,Commercial,893.7257139898508,1
+Atlas V,655,LEO,Vandenberg Space Force Base,Surveillance,333.53721676023923,1
+Atlas V,4918,DeepSpace,Guiana Space Centre,Scientific,1285.005330028242,1
+Falcon 9,2606,DeepSpace,Mahia Peninsula,Scientific,924.8059450319784,0
+Ariane 5,3209,GEO,Kennedy Space Center,Commercial,875.6964938627059,1
+Atlas V,931,LEO,Kennedy Space Center,Surveillance,354.7993962197349,0
+Delta IV Heavy,3885,DeepSpace,Mahia Peninsula,Scientific,1475.2009137713883,1
+Falcon 9,1121,SSO,Vandenberg Space Force Base,Surveillance,456.9803962616912,1
+Atlas V,6799,LEO,Kennedy Space Center,Commercial,635.0366138147551,1
+Ariane 5,2359,GEO,Guiana Space Centre,Commercial,765.9288803342337,1
+Atlas V,411,LEO,Vandenberg Space Force Base,Surveillance,321.6412183498115,1
+Ariane 5,5876,MEO,Guiana Space Centre,Commercial,920.0662940044474,1
+Atlas V,3634,GEO,Kennedy Space Center,Commercial,749.2116783752264,1
+Atlas V,2184,MEO,Guiana Space Centre,Commercial,467.54114333002275,1
+Falcon 9,2979,GEO,Guiana Space Centre,Commercial,781.8368574254606,1
+Falcon 9,2555,GEO,Kennedy Space Center,Commercial,712.6600982895725,1
+Atlas V,4993,GEO,Guiana Space Centre,Commercial,923.6619482586638,1
+Falcon 9,2526,MEO,Guiana Space Centre,Commercial,593.2063870381627,1
+Falcon 9,5747,LEO,Guiana Space Centre,Commercial,694.357126625411,1
+Falcon 9,6495,MEO,Kennedy Space Center,Commercial,889.6726899756475,1
+Falcon 9,2948,LEO,Satish Dhawan Space Centre,Scientific,542.4284923424801,1
+Falcon 9,6258,LEO,Kennedy Space Center,Commercial,717.2434587637318,1
+Atlas V,1811,LEO,Kennedy Space Center,Surveillance,388.2831256695009,1
+Falcon 9,3786,GEO,Kennedy Space Center,Commercial,874.248881044043,1
+Atlas V,6648,GEO,Guiana Space Centre,Commercial,1134.1490912697775,1
+Falcon 9,2298,LEO,Vandenberg Space Force Base,Surveillance,512.1347023998067,1
+Ariane 5,2946,GEO,Kennedy Space Center,Commercial,855.2213826063281,1
+Falcon 9,3293,MEO,Guiana Space Centre,Commercial,640.4458211048225,1
+PSLV,2818,SSO,Vandenberg Space Force Base,Surveillance,364.1415018508856,1
+Atlas V,426,DeepSpace,Mahia Peninsula,Scientific,395.0927111769003,1
+Falcon 9,2531,GEO,Kennedy Space Center,Commercial,711.6863759088442,1
+Ariane 5,4392,MEO,Guiana Space Centre,Commercial,803.6853002225009,1
+Falcon 9,4675,DeepSpace,Satish Dhawan Space Centre,Scientific,1340.7450590737471,1
+Ariane 5,6760,GEO,Guiana Space Centre,Commercial,1333.9574821173226,1
+Falcon 9,2025,SSO,Vandenberg Space Force Base,Surveillance,513.4195515469598,1
+Atlas V,5658,GEO,Guiana Space Centre,Commercial,1001.9122573397395,1
+Falcon 9,4313,LEO,Guiana Space Centre,Commercial,621.1096033133745,1
+Atlas V,6488,LEO,Guiana Space Centre,Commercial,620.7162855298828,1
+PSLV,3015,DeepSpace,Mahia Peninsula,Scientific,798.057180957042,1
+PSLV,928,SSO,Kennedy Space Center,Surveillance,254.5258554658853,1
+Atlas V,1794,SSO,Satish Dhawan Space Centre,Surveillance,402.97912816169145,1
+Atlas V,2105,DeepSpace,Guiana Space Centre,Scientific,722.5427489119721,1
+PSLV,1778,DeepSpace,Satish Dhawan Space Centre,Scientific,556.8318943787423,1
+Atlas V,4603,LEO,Satish Dhawan Space Centre,Scientific,539.1857975721894,1
+Falcon 9,6684,GEO,Kennedy Space Center,Commercial,1228.8595961941014,1
+Falcon 9,6867,GEO,Kennedy Space Center,Commercial,1259.6204828834427,1
+Atlas V,2414,GEO,Guiana Space Centre,Commercial,597.4865240756986,1
+Delta IV Heavy,2451,MEO,Vandenberg Space Force Base,Scientific,877.0066778507787,1
+Atlas V,3985,GEO,Kennedy Space Center,Commercial,797.3835968999634,1
+Falcon 9,3961,GEO,Kennedy Space Center,Commercial,893.3108295573254,1
+Falcon 9,2804,SSO,Kennedy Space Center,Surveillance,560.2219218020573,1
+PSLV,4238,LEO,Guiana Space Centre,Scientific,421.5062100865161,1
+Falcon 9,840,MEO,Guiana Space Centre,Scientific,458.99796402436084,1
+Ariane 5,5672,GEO,Kennedy Space Center,Commercial,1185.4344359452152,1
+Atlas V,5534,GEO,Kennedy Space Center,Commercial,998.9920326838476,1
+Falcon 9,3930,MEO,Guiana Space Centre,Commercial,687.7352596011987,1
+PSLV,1931,SSO,Vandenberg Space Force Base,Surveillance,308.75719053836787,1
+Delta IV Heavy,4228,LEO,Kennedy Space Center,Scientific,908.1987412219635,1
+Delta IV Heavy,1927,DeepSpace,Vandenberg Space Force Base,Scientific,1081.0002087677183,1
+Atlas V,2813,GEO,Guiana Space Centre,Commercial,659.6829051590568,1
+Atlas V,1000,SSO,Vandenberg Space Force Base,Surveillance,355.03009828071856,1
+PSLV,2832,DeepSpace,Guiana Space Centre,Scientific,775.9428110664078,1
+Falcon 9,3350,GEO,Kennedy Space Center,Commercial,814.053301182378,1
+Ariane 5,4062,MEO,Kennedy Space Center,Commercial,775.2348944809099,1
+PSLV,4155,DeepSpace,Kennedy Space Center,Scientific,1024.0094061333843,1
+Falcon 9,4320,GEO,Guiana Space Centre,Commercial,933.2498064450427,1
+PSLV,1985,MEO,Guiana Space Centre,Scientific,350.905418971865,1
+Atlas V,3712,MEO,Guiana Space Centre,Scientific,587.0525750812204,1
+Falcon 9,3695,MEO,Guiana Space Centre,Scientific,668.0241637418007,1
+Delta IV Heavy,4905,MEO,Kennedy Space Center,Scientific,1069.037915531893,1
+Atlas V,2471,SSO,Vandenberg Space Force Base,Surveillance,432.8294883071181,1
+Falcon 9,4472,MEO,Guiana Space Centre,Commercial,745.1506230714759,1
+Ariane 5,4014,LEO,Guiana Space Centre,Commercial,675.7313193335648,1
+Atlas V,2205,DeepSpace,Mahia Peninsula,Scientific,747.5714933565225,1
+Ariane 5,6050,GEO,Guiana Space Centre,Commercial,1237.546561831178,1
+Falcon 9,4388,DeepSpace,Guiana Space Centre,Scientific,1280.8477255406647,1
+Atlas V,357,SSO,Vandenberg Space Force Base,Surveillance,327.4335314376377,1
+PSLV,4559,DeepSpace,Mahia Peninsula,Scientific,1120.9973314171898,1
+Atlas V,5719,LEO,Kennedy Space Center,Commercial,583.7885431845111,1
+Atlas V,2393,LEO,Kennedy Space Center,Scientific,416.4294308630823,1
+PSLV,1866,DeepSpace,Mahia Peninsula,Scientific,580.8067722426075,1
+Falcon 9,5528,MEO,Kennedy Space Center,Commercial,821.5199809541665,1
+Atlas V,3508,GEO,Guiana Space Centre,Commercial,743.621544644901,1
+Falcon 9,2601,LEO,Vandenberg Space Force Base,Surveillance,521.8935155612024,1
+Atlas V,2502,GEO,Guiana Space Centre,Commercial,612.1144593139758,1
+Atlas V,2394,SSO,Vandenberg Space Force Base,Surveillance,427.30583697717526,1
+Falcon 9,2094,SSO,Vandenberg Space Force Base,Surveillance,518.0329668547347,0
+Ariane 5,6922,GEO,Kennedy Space Center,Commercial,1339.2070222086654,1
+Delta IV Heavy,318,DeepSpace,Satish Dhawan Space Centre,Scientific,758.2716653048635,1
+Falcon 9,1269,SSO,Vandenberg Space Force Base,Surveillance,470.85495371549405,1
+Falcon 9,6147,LEO,Guiana Space Centre,Commercial,712.5168487945515,1
+Falcon 9,4170,GEO,Kennedy Space Center,Commercial,923.0765090053446,1
+Atlas V,1927,SSO,Vandenberg Space Force Base,Surveillance,410.2408373697875,1
+Delta IV Heavy,2218,DeepSpace,Mahia Peninsula,Scientific,1137.583583725955,0
+Falcon 9,5925,GEO,Kennedy Space Center,Commercial,1138.4850447196795,1
+Atlas V,2061,LEO,Kennedy Space Center,Surveillance,409.989907877004,1
+Atlas V,4133,MEO,Kennedy Space Center,Commercial,607.5866668102623,1
+Falcon 9,1817,SSO,Vandenberg Space Force Base,Surveillance,503.5473207059107,1
+PSLV,963,SSO,Vandenberg Space Force Base,Surveillance,245.4872939097795,1
+PSLV,979,SSO,Satish Dhawan Space Centre,Surveillance,252.66567509616078,1
+Atlas V,6921,GEO,Kennedy Space Center,Commercial,1171.5006325831987,1
+Atlas V,4513,GEO,Guiana Space Centre,Commercial,865.9570373807244,1
+Delta IV Heavy,1150,LEO,Satish Dhawan Space Centre,Scientific,758.9320666288226,1
+PSLV,575,LEO,Kennedy Space Center,Surveillance,219.12666697321657,1
+Atlas V,406,SSO,Satish Dhawan Space Centre,Surveillance,330.609663928129,1
+Atlas V,4523,GEO,Guiana Space Centre,Commercial,873.8053652594743,1
+Atlas V,1326,LEO,Vandenberg Space Force Base,Surveillance,373.0039597741355,1
+Ariane 5,6969,LEO,Guiana Space Centre,Commercial,833.6659434035569,1
+Falcon 9,1854,SSO,Vandenberg Space Force Base,Surveillance,501.4223919399121,1
+Ariane 5,5267,GEO,Kennedy Space Center,Commercial,1130.719793016332,1
+Falcon 9,2297,SSO,Satish Dhawan Space Centre,Surveillance,526.1075062745597,1
+Delta IV Heavy,1796,DeepSpace,Satish Dhawan Space Centre,Scientific,1063.7890395963836,1
+Delta IV Heavy,1964,DeepSpace,Kennedy Space Center,Scientific,1100.6489133390533,1
+PSLV,629,SSO,Vandenberg Space Force Base,Surveillance,239.2898566798279,1
+PSLV,575,LEO,Vandenberg Space Force Base,Surveillance,225.45919007856403,1
+Ariane 5,6250,GEO,Guiana Space Centre,Commercial,1261.3829895401382,1
+Falcon 9,1259,SSO,Vandenberg Space Force Base,Surveillance,475.10910321193086,1
+Falcon 9,2199,SSO,Vandenberg Space Force Base,Surveillance,516.8882760906547,1
+Falcon 9,1233,SSO,Vandenberg Space Force Base,Surveillance,468.57710016597053,1
+Atlas V,4399,GEO,Guiana Space Centre,Commercial,859.4555849886942,1
+Ariane 5,6572,GEO,Kennedy Space Center,Commercial,1305.653891685675,1
+Ariane 5,3853,GEO,Kennedy Space Center,Commercial,956.7839038505493,1
+Delta IV Heavy,4529,LEO,Kennedy Space Center,Scientific,920.8018500426873,1
+Ariane 5,4078,GEO,Kennedy Space Center,Commercial,992.1160965247695,1
+Ariane 5,6010,LEO,Kennedy Space Center,Commercial,776.9841529394915,1
+Falcon 9,2938,GEO,Guiana Space Centre,Commercial,766.0385881277564,1
+PSLV,3462,DeepSpace,Mahia Peninsula,Scientific,890.7284267680909,1
+PSLV,1433,SSO,Vandenberg Space Force Base,Surveillance,280.48857782653374,0
+Falcon 9,997,LEO,Vandenberg Space Force Base,Surveillance,458.3603523575543,1
+Delta IV Heavy,4453,DeepSpace,Guiana Space Centre,Scientific,1596.8059377545517,1
+PSLV,3625,DeepSpace,Vandenberg Space Force Base,Scientific,929.2637441278531,1
+Falcon 9,1277,LEO,Satish Dhawan Space Centre,Scientific,462.3519250070182,1
+Atlas V,2060,GEO,Kennedy Space Center,Commercial,563.1315019393151,1
+Atlas V,6848,GEO,Guiana Space Centre,Commercial,1161.780357647219,1
+Falcon 9,5220,GEO,Guiana Space Centre,Commercial,1043.9373195730932,1
+Falcon 9,2184,SSO,Satish Dhawan Space Centre,Surveillance,519.1339109641704,1
+Atlas V,2974,GEO,Kennedy Space Center,Commercial,662.6733143217231,1
+Falcon 9,2774,LEO,Kennedy Space Center,Scientific,542.0552140074581,1
+Atlas V,3749,GEO,Kennedy Space Center,Commercial,777.100898632462,1
+Falcon 9,1790,SSO,Kennedy Space Center,Surveillance,492.950166395499,1
+Atlas V,2582,LEO,Kennedy Space Center,Commercial,421.80487311661545,0
+Atlas V,2903,GEO,Kennedy Space Center,Commercial,657.4929214721875,1
+Atlas V,724,DeepSpace,Satish Dhawan Space Centre,Scientific,439.39505845493164,0
+Falcon 9,6228,LEO,Kennedy Space Center,Commercial,709.5459219689119,1
+Falcon 9,3256,GEO,Guiana Space Centre,Commercial,814.5154790712933,1
+Falcon 9,3658,MEO,Kennedy Space Center,Commercial,670.9759989356941,1
+Falcon 9,3978,LEO,Kennedy Space Center,Commercial,608.0941387790556,1
+Atlas V,3525,GEO,Guiana Space Centre,Commercial,743.1259581276341,1
+Ariane 5,5905,GEO,Guiana Space Centre,Commercial,1227.9760808356946,1
+Falcon 9,4687,GEO,Kennedy Space Center,Commercial,978.9029871000223,1
+Ariane 5,6051,GEO,Kennedy Space Center,Commercial,1229.4241243595136,1
+Atlas V,1926,SSO,Vandenberg Space Force Base,Surveillance,397.5881300718255,1
+Atlas V,3403,LEO,Kennedy Space Center,Scientific,469.96168863944087,1
+Falcon 9,6771,LEO,Kennedy Space Center,Commercial,730.1743136045028,1
+Delta IV Heavy,312,LEO,Kennedy Space Center,Scientific,719.0490819154604,1
+Atlas V,3182,LEO,Guiana Space Centre,Commercial,455.44502911583146,1
+Atlas V,4763,LEO,Guiana Space Centre,Commercial,538.0643452797141,1
+Falcon 9,5986,GEO,Guiana Space Centre,Commercial,1157.9650429925607,1
+Falcon 9,3376,GEO,Kennedy Space Center,Commercial,821.2174857324728,1
+Falcon 9,2274,GEO,Guiana Space Centre,Commercial,676.6750942162392,1
+Ariane 5,3568,MEO,Guiana Space Centre,Commercial,739.5263936814505,1
+Falcon 9,5772,GEO,Guiana Space Centre,Commercial,1126.2663068450702,1
+Falcon 9,1721,MEO,Satish Dhawan Space Centre,Scientific,524.3875728283623,1
+Ariane 5,5539,GEO,Guiana Space Centre,Commercial,1178.6869561855865,1
+Atlas V,1142,LEO,Vandenberg Space Force Base,Surveillance,365.5023160670929,0
+Ariane 5,6549,GEO,Kennedy Space Center,Commercial,1297.2858261342349,1
+Falcon 9,2660,DeepSpace,Guiana Space Centre,Scientific,934.8540299348795,1
+Atlas V,2772,LEO,Kennedy Space Center,Commercial,447.8225156145217,1
+PSLV,395,SSO,Vandenberg Space Force Base,Surveillance,225.5737342882821,1
+Falcon 9,3070,LEO,Kennedy Space Center,Commercial,548.9201423023229,1
+Falcon 9,1927,MEO,Kennedy Space Center,Scientific,553.3837978129559,1
+Falcon 9,2995,GEO,Guiana Space Centre,Commercial,775.5192336297372,1
+Atlas V,2861,DeepSpace,Mahia Peninsula,Scientific,867.5525265696392,0
+Falcon 9,2111,GEO,Kennedy Space Center,Commercial,658.9448991842522,0
+Falcon 9,4763,GEO,Guiana Space Centre,Commercial,993.3502732369594,1
+Ariane 5,5457,GEO,Kennedy Space Center,Commercial,1155.0416830356344,1
+Falcon 9,2054,GEO,Kennedy Space Center,Commercial,665.4442029749143,1
+PSLV,1096,LEO,Vandenberg Space Force Base,Surveillance,249.90659676808463,1
+Ariane 5,5077,GEO,Guiana Space Centre,Commercial,1110.9736355032267,1
+Atlas V,2768,SSO,Vandenberg Space Force Base,Surveillance,451.92426064533015,1
+PSLV,862,LEO,Satish Dhawan Space Centre,Surveillance,240.91693478463952,1
+Falcon 9,2616,LEO,Vandenberg Space Force Base,Surveillance,526.975891274177,1
+Falcon 9,2628,SSO,Vandenberg Space Force Base,Surveillance,553.9097643647551,1
+Atlas V,2681,GEO,Guiana Space Centre,Commercial,634.8236166494696,1
+Falcon 9,1643,SSO,Vandenberg Space Force Base,Surveillance,490.46056274609214,1
+Falcon 9,5739,GEO,Kennedy Space Center,Commercial,1119.2330914545723,1
+Ariane 5,3544,GEO,Guiana Space Centre,Commercial,919.1419354098944,1
+Falcon 9,3564,GEO,Kennedy Space Center,Commercial,854.5858329629646,1
+Atlas V,1574,SSO,Vandenberg Space Force Base,Surveillance,380.2784531497531,1
+PSLV,3311,DeepSpace,Kennedy Space Center,Scientific,857.7151123593917,1
+Atlas V,130,DeepSpace,Mahia Peninsula,Scientific,328.2294378363572,1
+Ariane 5,4804,GEO,Kennedy Space Center,Commercial,1075.0766949240262,1
+PSLV,3892,LEO,Satish Dhawan Space Centre,Scientific,387.5577994376672,1
+Falcon 9,2235,LEO,Guiana Space Centre,Commercial,507.68148768917,0
+PSLV,2687,LEO,Vandenberg Space Force Base,Surveillance,335.99946262230094,0
+Falcon 9,4469,MEO,Satish Dhawan Space Centre,Scientific,738.7624178446398,1
+Falcon 9,1496,LEO,Satish Dhawan Space Centre,Surveillance,478.94649869676323,1
+Atlas V,1028,SSO,Vandenberg Space Force Base,Surveillance,362.9378219053918,1
+Falcon 9,3881,MEO,Guiana Space Centre,Commercial,683.73585372657,1
+Falcon 9,5299,GEO,Kennedy Space Center,Commercial,1065.3945466724833,1
+PSLV,1934,SSO,Satish Dhawan Space Centre,Surveillance,300.2877364258829,1
+Ariane 5,5970,GEO,Kennedy Space Center,Commercial,1220.3959501725037,1
+Atlas V,4510,MEO,Kennedy Space Center,Commercial,642.3616462648507,1
+Falcon 9,5816,MEO,Guiana Space Centre,Commercial,843.8022853785894,1
+Atlas V,3939,GEO,Kennedy Space Center,Commercial,800.3936220154102,1
+Atlas V,465,MEO,Vandenberg Space Force Base,Scientific,343.4646283797003,1
+Atlas V,6284,GEO,Guiana Space Centre,Commercial,1095.4132897167397,1
+Ariane 5,5275,GEO,Guiana Space Centre,Commercial,1148.0331050779687,1
+Atlas V,2500,SSO,Vandenberg Space Force Base,Surveillance,433.04638848695197,1
+Falcon 9,4351,GEO,Guiana Space Centre,Commercial,950.2342975919821,1
+Falcon 9,2956,GEO,Kennedy Space Center,Commercial,767.0553731201996,1
+Atlas V,1392,LEO,Kennedy Space Center,Surveillance,375.72373666654556,1
+PSLV,1749,DeepSpace,Satish Dhawan Space Centre,Scientific,558.9234657876397,1
+Atlas V,3366,GEO,Guiana Space Centre,Commercial,717.1085149175582,1
+Falcon 9,1145,SSO,Satish Dhawan Space Centre,Surveillance,456.6981235279223,1
+Atlas V,5129,GEO,Kennedy Space Center,Commercial,946.9218728177451,1
+Falcon 9,2623,SSO,Satish Dhawan Space Centre,Surveillance,537.5362153146068,1
+Atlas V,818,SSO,Vandenberg Space Force Base,Surveillance,343.9186795887838,1
+Falcon 9,1538,LEO,Vandenberg Space Force Base,Surveillance,484.27523249366027,1
+Atlas V,2611,GEO,Kennedy Space Center,Commercial,626.2362966862456,1
+PSLV,1068,SSO,Kennedy Space Center,Surveillance,256.4842251258205,1
+Atlas V,2818,GEO,Guiana Space Centre,Commercial,659.7724362992376,1
+Atlas V,3078,MEO,Mahia Peninsula,Scientific,525.841808399327,1
+PSLV,4665,MEO,Satish Dhawan Space Centre,Scientific,544.9321954376554,1
+Atlas V,2214,SSO,Vandenberg Space Force Base,Surveillance,427.1180222972573,1
+PSLV,2936,SSO,Kennedy Space Center,Surveillance,361.48095765190226,1
+Atlas V,2584,LEO,Kennedy Space Center,Surveillance,421.0033934316805,1
+Falcon 9,1114,SSO,Kennedy Space Center,Surveillance,470.36801712896687,1
+PSLV,3749,DeepSpace,Kennedy Space Center,Scientific,954.7490776656103,1
+Atlas V,948,LEO,Vandenberg Space Force Base,Surveillance,350.1410576975043,1
+Falcon 9,694,SSO,Satish Dhawan Space Centre,Surveillance,443.25848600741705,1
+Falcon 9,2928,SSO,Satish Dhawan Space Centre,Surveillance,554.1546429825681,1
+Ariane 5,4140,LEO,Guiana Space Centre,Commercial,684.3616084323847,1
+Falcon 9,3354,GEO,Kennedy Space Center,Commercial,811.5992479905525,1
+PSLV,1973,SSO,Vandenberg Space Force Base,Surveillance,305.19813267498404,1
+Ariane 5,2835,MEO,Kennedy Space Center,Commercial,689.1952017875482,1
+Falcon 9,4053,GEO,Kennedy Space Center,Commercial,915.1474615757265,1
+PSLV,2661,DeepSpace,Satish Dhawan Space Centre,Scientific,731.9492317772724,1
+Ariane 5,6507,GEO,Guiana Space Centre,Commercial,1301.470072839667,1
+Ariane 5,4666,GEO,Kennedy Space Center,Commercial,1053.8122423721547,1
+PSLV,2188,DeepSpace,Mahia Peninsula,Scientific,633.0821246312021,1
+Falcon 9,5053,GEO,Guiana Space Centre,Commercial,1030.0621681639732,1
+Atlas V,1213,SSO,Vandenberg Space Force Base,Surveillance,361.62934444098875,1
+Falcon 9,3505,GEO,Kennedy Space Center,Commercial,843.8818856345582,1
+Delta IV Heavy,4401,MEO,Guiana Space Centre,Scientific,1023.5052725630451,1
+Atlas V,3971,GEO,Kennedy Space Center,Commercial,796.4884299713403,1
+Ariane 5,6859,GEO,Kennedy Space Center,Commercial,1345.636275270822,1
+Falcon 9,1524,SSO,Vandenberg Space Force Base,Surveillance,485.76629376918424,1
+Atlas V,6641,GEO,Kennedy Space Center,Commercial,1125.6543200104961,1
+Falcon 9,423,SSO,Vandenberg Space Force Base,Surveillance,414.1541522564072,1
+PSLV,4983,MEO,Mahia Peninsula,Scientific,583.0602729815452,1
+Falcon 9,1646,LEO,Kennedy Space Center,Surveillance,483.9372909429164,0
+PSLV,2593,SSO,Kennedy Space Center,Surveillance,334.74158900033893,0
+Falcon 9,4990,LEO,Kennedy Space Center,Commercial,643.7503633422436,1
+Ariane 5,4160,LEO,Kennedy Space Center,Commercial,689.531770166782,1
+Delta IV Heavy,220,DeepSpace,Guiana Space Centre,Scientific,746.8949555228313,1
+Falcon 9,6410,GEO,Guiana Space Centre,Commercial,1210.1276480110641,1
+Atlas V,3537,LEO,Satish Dhawan Space Centre,Scientific,471.8831179250459,1
+Atlas V,2663,GEO,Kennedy Space Center,Commercial,637.2631469976486,1
+Delta IV Heavy,4357,DeepSpace,Satish Dhawan Space Centre,Scientific,1581.2459027966772,1
+Atlas V,6190,LEO,Kennedy Space Center,Commercial,611.815420294265,1
+Atlas V,2904,LEO,Guiana Space Centre,Commercial,446.76567003128537,1
+Falcon 9,2162,SSO,Satish Dhawan Space Centre,Surveillance,517.5494631436882,1
+Atlas V,5232,LEO,Guiana Space Centre,Commercial,569.4768789205326,1
+PSLV,4002,MEO,Guiana Space Centre,Scientific,501.0379323482681,1
+Atlas V,5239,GEO,Kennedy Space Center,Commercial,963.3047741875971,1
+Atlas V,522,LEO,Kennedy Space Center,Surveillance,328.13346237811226,1
+Falcon 9,2151,LEO,Guiana Space Centre,Commercial,506.1801393385025,1
+Falcon 9,2628,GEO,Kennedy Space Center,Commercial,735.806981293343,1
+Falcon 9,3813,DeepSpace,Kennedy Space Center,Scientific,1172.07595853847,1
+Ariane 5,4628,GEO,Guiana Space Centre,Commercial,1056.955294836834,1
+PSLV,3519,DeepSpace,Mahia Peninsula,Scientific,911.5605031903713,1
+PSLV,1200,SSO,Kennedy Space Center,Surveillance,266.48332481445703,1
+Atlas V,2846,MEO,Guiana Space Centre,Commercial,514.9659867361754,1
+Delta IV Heavy,3455,DeepSpace,Vandenberg Space Force Base,Scientific,1390.2123509041633,1
+PSLV,1859,SSO,Vandenberg Space Force Base,Surveillance,307.80566884180564,1
+Falcon 9,1446,LEO,Kennedy Space Center,Scientific,466.4028666750533,1
+Falcon 9,2862,SSO,Vandenberg Space Force Base,Surveillance,547.4554764768504,1
+Falcon 9,4835,MEO,Satish Dhawan Space Centre,Scientific,754.9242506761985,1
+Atlas V,3777,GEO,Guiana Space Centre,Commercial,763.0548154506405,1
+Atlas V,6022,LEO,Guiana Space Centre,Commercial,593.7702881573615,1
+Falcon 9,2451,SSO,Vandenberg Space Force Base,Surveillance,530.7173308219849,1
+Falcon 9,5054,GEO,Kennedy Space Center,Commercial,1033.9550007630157,1
+PSLV,2869,LEO,Kennedy Space Center,Scientific,346.92843579561963,1
+Ariane 5,4387,GEO,Kennedy Space Center,Commercial,1020.0392983221428,1
+Falcon 9,4364,GEO,Guiana Space Centre,Commercial,952.671255284185,1
+Falcon 9,120,MEO,Mahia Peninsula,Scientific,418.9590262702118,1
+Ariane 5,2165,MEO,Guiana Space Centre,Commercial,649.0802822904897,1
+Atlas V,4227,DeepSpace,Satish Dhawan Space Centre,Scientific,1137.9891349380387,1
+Ariane 5,4655,GEO,Guiana Space Centre,Commercial,1071.6049631833512,1
+Atlas V,5163,GEO,Guiana Space Centre,Commercial,936.7873388849708,1
+Falcon 9,3547,GEO,Kennedy Space Center,Commercial,850.5400783181399,1
+Falcon 9,3254,GEO,Kennedy Space Center,Commercial,809.5418478984377,1
+Falcon 9,2097,LEO,Kennedy Space Center,Scientific,500.7121261730745,1
+Atlas V,3881,LEO,Guiana Space Centre,Commercial,484.27541071545295,1
+Atlas V,3980,GEO,Guiana Space Centre,Commercial,799.8258531297126,1
+Ariane 5,2214,MEO,Kennedy Space Center,Commercial,640.9709761704862,1
+Atlas V,2426,LEO,Vandenberg Space Force Base,Surveillance,418.2314954579074,1
+PSLV,568,SSO,Satish Dhawan Space Centre,Surveillance,221.42875146291823,1
+Ariane 5,6415,MEO,Guiana Space Centre,Commercial,957.1655785891472,1
+Ariane 5,2188,MEO,Guiana Space Centre,Commercial,634.6190674025376,1
+Atlas V,6353,MEO,Kennedy Space Center,Commercial,769.0884334950517,1
+Atlas V,1812,SSO,Satish Dhawan Space Centre,Surveillance,393.22207099202757,1
+Atlas V,5404,LEO,Guiana Space Centre,Commercial,561.382130794806,1
+Atlas V,366,DeepSpace,Guiana Space Centre,Scientific,374.89357434577073,1
+Falcon 9,2704,GEO,Guiana Space Centre,Commercial,741.3443130869163,1
+Atlas V,2207,SSO,Vandenberg Space Force Base,Surveillance,428.28935998634756,1
+Atlas V,590,SSO,Vandenberg Space Force Base,Surveillance,327.34466512965014,1
+Atlas V,1926,SSO,Satish Dhawan Space Centre,Surveillance,399.6945329981416,1
+Atlas V,509,DeepSpace,Mahia Peninsula,Scientific,391.91110486978846,1
+Falcon 9,1117,DeepSpace,Satish Dhawan Space Centre,Scientific,622.7942340500513,1
+Falcon 9,1609,DeepSpace,Kennedy Space Center,Scientific,730.7301191274213,1
+Ariane 5,6630,LEO,Guiana Space Centre,Commercial,804.610669401464,1
+Atlas V,6054,GEO,Kennedy Space Center,Commercial,1058.5726373686812,1
+Falcon 9,5816,MEO,Kennedy Space Center,Commercial,830.4174513064039,1
+Atlas V,1541,SSO,Satish Dhawan Space Centre,Surveillance,389.50533331974407,1
+Atlas V,4061,GEO,Guiana Space Centre,Commercial,806.0939101862276,1
+Ariane 5,3282,GEO,Guiana Space Centre,Commercial,881.1818991483459,1
+Atlas V,2418,LEO,Vandenberg Space Force Base,Surveillance,413.28186451447635,1
+Delta IV Heavy,2005,DeepSpace,Guiana Space Centre,Scientific,1105.243031482464,1
+PSLV,1047,LEO,Vandenberg Space Force Base,Surveillance,247.30855055259508,1
+Atlas V,308,LEO,Kennedy Space Center,Surveillance,311.9452384435953,1
+Atlas V,1143,SSO,Vandenberg Space Force Base,Surveillance,372.43988631805877,1
+Falcon 9,2450,LEO,Vandenberg Space Force Base,Surveillance,529.12940152194,1
+Atlas V,5855,GEO,Kennedy Space Center,Commercial,1030.37545586005,1
+Atlas V,2638,LEO,Kennedy Space Center,Surveillance,435.73945900719906,1
+Atlas V,6574,GEO,Kennedy Space Center,Commercial,1113.2186258246013,1
+Falcon 9,6189,MEO,Guiana Space Centre,Commercial,874.1407925554363,1
+PSLV,1858,LEO,Vandenberg Space Force Base,Surveillance,297.0395268027741,1
+PSLV,4295,LEO,Guiana Space Centre,Scientific,410.3176876223829,1
+Ariane 5,6062,GEO,Kennedy Space Center,Commercial,1242.5619932779712,1
+Atlas V,6099,MEO,Kennedy Space Center,Commercial,751.3182091200722,1
+Delta IV Heavy,1324,DeepSpace,Mahia Peninsula,Scientific,972.8323459416658,1
+Atlas V,2376,LEO,Vandenberg Space Force Base,Surveillance,410.06303731052054,1
+Ariane 5,6679,GEO,Guiana Space Centre,Commercial,1321.0073546659926,1
+Ariane 5,2060,GEO,Guiana Space Centre,Commercial,739.8409113855802,1
+Falcon 9,2370,MEO,Guiana Space Centre,Commercial,567.8884743977611,1
+Atlas V,926,SSO,Satish Dhawan Space Centre,Surveillance,358.96792936386055,1
+PSLV,457,SSO,Kennedy Space Center,Surveillance,215.77684847641754,1
+Falcon 9,2057,DeepSpace,Guiana Space Centre,Scientific,812.0865546178602,1
+Atlas V,1767,LEO,Vandenberg Space Force Base,Surveillance,380.1935973796035,0
+PSLV,715,SSO,Vandenberg Space Force Base,Surveillance,238.03869350241416,1
+Atlas V,2190,MEO,Kennedy Space Center,Commercial,460.062909132967,1
+PSLV,2004,SSO,Vandenberg Space Force Base,Surveillance,305.90439709239837,1
+Atlas V,693,DeepSpace,Satish Dhawan Space Centre,Scientific,447.39595252576214,1
+Atlas V,3444,LEO,Mahia Peninsula,Scientific,466.59141877987184,1
+Falcon 9,477,LEO,Mahia Peninsula,Scientific,426.4205817182727,1
+PSLV,602,MEO,Kennedy Space Center,Scientific,239.238009142746,1
+Falcon 9,5951,GEO,Guiana Space Centre,Commercial,1142.7919482613295,1
+Atlas V,1657,SSO,Vandenberg Space Force Base,Surveillance,391.88122850312647,1
+Falcon 9,448,SSO,Kennedy Space Center,Surveillance,431.8643547317074,1
+Ariane 5,2954,MEO,Kennedy Space Center,Commercial,698.6730992814882,1
+Falcon 9,6601,MEO,Kennedy Space Center,Commercial,886.683216479003,1
+Atlas V,4322,MEO,Kennedy Space Center,Commercial,632.958899386932,1
+Ariane 5,5501,MEO,Guiana Space Centre,Commercial,896.5447993481193,1
+Delta IV Heavy,2063,DeepSpace,Mahia Peninsula,Scientific,1116.1883603773117,1
+Falcon 9,2426,GEO,Guiana Space Centre,Commercial,708.9020569816458,1
+PSLV,2569,SSO,Satish Dhawan Space Centre,Surveillance,341.56728327081083,0
+Atlas V,1095,LEO,Kennedy Space Center,Surveillance,352.7279745543887,1
+Falcon 9,1171,MEO,Guiana Space Centre,Scientific,490.1832974130785,1
+Falcon 9,1048,SSO,Vandenberg Space Force Base,Surveillance,456.56291871852915,1
+Falcon 9,1771,LEO,Vandenberg Space Force Base,Scientific,488.2441853385698,1
+Falcon 9,3867,LEO,Kennedy Space Center,Commercial,600.8689565469153,1
+PSLV,1788,SSO,Vandenberg Space Force Base,Surveillance,288.618200513791,1
+Atlas V,2287,SSO,Vandenberg Space Force Base,Surveillance,431.13275115660616,1
+Delta IV Heavy,2214,MEO,Satish Dhawan Space Centre,Scientific,867.342779703639,1
+Falcon 9,2288,SSO,Vandenberg Space Force Base,Surveillance,525.0265776097849,1
+Atlas V,3127,LEO,Guiana Space Centre,Commercial,464.64930434605674,1
+Delta IV Heavy,1254,MEO,Kennedy Space Center,Scientific,795.6351321637534,1
+Falcon 9,5046,GEO,Kennedy Space Center,Commercial,1036.9369010680666,1
+Falcon 9,794,SSO,Vandenberg Space Force Base,Surveillance,445.14581738153777,0
+Falcon 9,2970,SSO,Vandenberg Space Force Base,Surveillance,558.7808738242722,1
+Falcon 9,4109,LEO,Kennedy Space Center,Commercial,597.8879618892784,1
+Atlas V,5914,LEO,Guiana Space Centre,Commercial,587.9789114071127,1
+Ariane 5,2358,LEO,Guiana Space Centre,Commercial,598.5333374822994,1
+Atlas V,2130,SSO,Vandenberg Space Force Base,Surveillance,423.10925343664627,1
+Falcon 9,2959,SSO,Vandenberg Space Force Base,Surveillance,558.6711546460274,1
+Atlas V,1664,SSO,Vandenberg Space Force Base,Surveillance,383.95013210092526,1
+Falcon 9,2220,LEO,Vandenberg Space Force Base,Surveillance,512.1187661189615,1
+Atlas V,3643,GEO,Guiana Space Centre,Commercial,755.3557923609537,1
+PSLV,2203,LEO,Vandenberg Space Force Base,Surveillance,312.466966574009,1
+Ariane 5,3108,GEO,Guiana Space Centre,Commercial,870.224300466418,1
+Ariane 5,5425,GEO,Guiana Space Centre,Commercial,1155.3801731399203,1
+Falcon 9,2935,SSO,Kennedy Space Center,Surveillance,554.7786912828708,0
+Ariane 5,4158,GEO,Guiana Space Centre,Commercial,1002.9559122367143,1
+Ariane 5,3546,GEO,Guiana Space Centre,Commercial,919.8301722355532,1
+Falcon 9,5025,LEO,Kennedy Space Center,Commercial,643.853968274426,1
+PSLV,2448,SSO,Kennedy Space Center,Surveillance,343.28877052684663,1
+Atlas V,3110,LEO,Guiana Space Centre,Commercial,455.7446805654192,1
+PSLV,1405,LEO,Vandenberg Space Force Base,Surveillance,267.6077370205676,1
+PSLV,2947,SSO,Satish Dhawan Space Centre,Surveillance,366.0202217475319,1
+Falcon 9,2823,GEO,Guiana Space Centre,Commercial,756.1886093560606,1
+Atlas V,5669,MEO,Kennedy Space Center,Commercial,733.9017963445108,1
+Falcon 9,3211,GEO,Guiana Space Centre,Commercial,796.7471082630773,1
+Falcon 9,1179,SSO,Vandenberg Space Force Base,Surveillance,460.06632456618036,1
+Falcon 9,2442,LEO,Kennedy Space Center,Commercial,527.250923753403,1
+Atlas V,2792,SSO,Vandenberg Space Force Base,Surveillance,455.52021796680646,1
+PSLV,1690,SSO,Satish Dhawan Space Centre,Surveillance,302.8967356881628,1
+Falcon 9,2123,GEO,Kennedy Space Center,Commercial,669.7392090667387,1
+Atlas V,4117,GEO,Kennedy Space Center,Commercial,813.6885411864281,1
+Ariane 5,2171,GEO,Kennedy Space Center,Commercial,747.6652657478589,1
+Atlas V,4294,DeepSpace,Satish Dhawan Space Centre,Scientific,1164.3735721413734,1
+Falcon 9,6442,GEO,Guiana Space Centre,Commercial,1214.6886291347844,1
+Atlas V,325,LEO,Satish Dhawan Space Centre,Surveillance,324.3559137533325,1
+Delta IV Heavy,813,LEO,Kennedy Space Center,Scientific,750.3502112244397,1
+Falcon 9,6907,GEO,Guiana Space Centre,Commercial,1267.7577512364312,1
+Atlas V,855,DeepSpace,Vandenberg Space Force Base,Scientific,465.0084715338094,1
+Falcon 9,5187,GEO,Kennedy Space Center,Commercial,1043.5738356482855,1
+Falcon 9,2754,SSO,Vandenberg Space Force Base,Surveillance,542.516123932808,1
+Ariane 5,5673,GEO,Kennedy Space Center,Commercial,1193.2445864802428,1
+Falcon 9,1986,SSO,Kennedy Space Center,Surveillance,514.2955506387914,1
+Falcon 9,2458,LEO,Satish Dhawan Space Centre,Surveillance,528.0835991844712,1
+Delta IV Heavy,3952,DeepSpace,Mahia Peninsula,Scientific,1482.3263391622736,1
+Falcon 9,2473,LEO,Vandenberg Space Force Base,Surveillance,526.0280369919071,1
+PSLV,2876,SSO,Vandenberg Space Force Base,Surveillance,362.71329055210725,1
+Falcon 9,5336,GEO,Guiana Space Centre,Commercial,1069.559137735793,1
+Falcon 9,4329,GEO,Kennedy Space Center,Commercial,949.161741176918,1
+Ariane 5,3222,GEO,Guiana Space Centre,Commercial,877.7802003182619,1
+Atlas V,1863,DeepSpace,Vandenberg Space Force Base,Scientific,679.0710179393351,1
+Ariane 5,2807,MEO,Guiana Space Centre,Commercial,695.2300861045183,1
+Atlas V,2010,LEO,Vandenberg Space Force Base,Surveillance,402.2755669383353,1
+PSLV,3041,DeepSpace,Guiana Space Centre,Scientific,811.1477871847032,1
+Ariane 5,3834,GEO,Guiana Space Centre,Commercial,952.3988956074396,1
+Atlas V,3722,GEO,Kennedy Space Center,Commercial,756.7054585834264,1
+Falcon 9,1089,LEO,Satish Dhawan Space Centre,Surveillance,453.6519414521142,0
+Falcon 9,1151,LEO,Vandenberg Space Force Base,Surveillance,462.8575403089988,1
+PSLV,3305,LEO,Guiana Space Centre,Scientific,371.8615118573563,1
+Atlas V,4962,DeepSpace,Guiana Space Centre,Scientific,1296.01457688874,1
+Falcon 9,6830,GEO,Guiana Space Centre,Commercial,1259.3617615073015,1
+Atlas V,641,MEO,Vandenberg Space Force Base,Scientific,349.8562721621072,1
+Falcon 9,2307,GEO,Kennedy Space Center,Commercial,690.8337272749939,1
+Atlas V,4107,GEO,Kennedy Space Center,Commercial,816.9319772363268,1
+Atlas V,2636,SSO,Satish Dhawan Space Centre,Surveillance,450.9110194582855,1
+Falcon 9,1697,SSO,Satish Dhawan Space Centre,Surveillance,497.1354305655322,1
+Delta IV Heavy,3565,DeepSpace,Kennedy Space Center,Scientific,1406.7778212813532,1
+Falcon 9,1405,SSO,Vandenberg Space Force Base,Surveillance,472.6894915855816,1
+PSLV,1640,DeepSpace,Guiana Space Centre,Scientific,533.2933571584852,1
+PSLV,1188,SSO,Satish Dhawan Space Centre,Surveillance,269.77661772319937,1
+Atlas V,4711,GEO,Kennedy Space Center,Commercial,885.2016250969264,1
+Falcon 9,5357,LEO,Guiana Space Centre,Commercial,677.6214201965823,1
+Atlas V,5461,GEO,Guiana Space Centre,Commercial,976.7457847665135,1
+Ariane 5,2210,GEO,Kennedy Space Center,Commercial,759.5568556843436,1
+Atlas V,2305,LEO,Satish Dhawan Space Centre,Surveillance,414.0425493323619,1
+PSLV,1265,SSO,Satish Dhawan Space Centre,Surveillance,278.06708713224475,1
+Ariane 5,5998,GEO,Guiana Space Centre,Commercial,1219.8295309319044,1
+Falcon 9,1903,DeepSpace,Vandenberg Space Force Base,Scientific,787.3172579316075,1
+Ariane 5,2525,GEO,Guiana Space Centre,Commercial,786.0827067265606,1
+Falcon 9,2162,MEO,Kennedy Space Center,Commercial,556.7242933819518,1
+Atlas V,1182,DeepSpace,Vandenberg Space Force Base,Scientific,540.4596831175118,1
+Atlas V,4031,MEO,Kennedy Space Center,Commercial,593.9486317746457,1
+Ariane 5,6220,GEO,Guiana Space Centre,Commercial,1247.9850929718618,1
+PSLV,2851,LEO,Kennedy Space Center,Surveillance,335.06491010521313,1
+Ariane 5,2983,MEO,Kennedy Space Center,Commercial,700.0070727830273,1
+Atlas V,3577,DeepSpace,Guiana Space Centre,Scientific,1021.3225530819765,1
+Falcon 9,3302,GEO,Kennedy Space Center,Commercial,821.1601845152109,1
+Atlas V,3023,MEO,Kennedy Space Center,Commercial,535.3811702481245,1
+Ariane 5,3595,GEO,Guiana Space Centre,Commercial,930.7661783337184,1
+PSLV,4266,LEO,Guiana Space Centre,Scientific,412.5844671790027,1
+PSLV,4309,DeepSpace,Guiana Space Centre,Scientific,1058.6652819931537,1
+Falcon 9,2759,SSO,Vandenberg Space Force Base,Surveillance,555.6838877087948,1
+Ariane 5,2044,GEO,Guiana Space Centre,Commercial,737.2045247557131,1
+Falcon 9,5434,MEO,Kennedy Space Center,Commercial,800.013352330469,1
+Falcon 9,4617,GEO,Guiana Space Centre,Commercial,971.1347257482961,1
+Atlas V,5708,GEO,Kennedy Space Center,Commercial,1019.8621758591459,1
+Atlas V,5737,GEO,Kennedy Space Center,Commercial,1022.305508084784,1
+Ariane 5,2464,LEO,Guiana Space Centre,Commercial,607.3089335397093,1
+Falcon 9,4593,LEO,Kennedy Space Center,Commercial,628.7660389644385,1
+Atlas V,1642,SSO,Vandenberg Space Force Base,Surveillance,384.3263616854229,1
+Falcon 9,2568,MEO,Kennedy Space Center,Commercial,597.0842579189435,1
+PSLV,587,SSO,Satish Dhawan Space Centre,Surveillance,225.55293602926693,0
+Atlas V,2549,SSO,Vandenberg Space Force Base,Surveillance,445.66008098435236,1
+Ariane 5,2354,LEO,Kennedy Space Center,Commercial,604.5941706902702,1
+Falcon 9,3713,GEO,Kennedy Space Center,Commercial,863.2019562199405,1
+Atlas V,3100,GEO,Guiana Space Centre,Commercial,686.2427399110636,1
+Falcon 9,4373,GEO,Kennedy Space Center,Commercial,940.4820490436423,1
+Atlas V,6726,GEO,Guiana Space Centre,Commercial,1145.1730932267656,1
+Ariane 5,2088,GEO,Guiana Space Centre,Commercial,749.531198791538,1
+PSLV,1629,SSO,Kennedy Space Center,Surveillance,290.4026361118336,1
+Atlas V,3216,GEO,Kennedy Space Center,Commercial,710.0552787842278,1
+Atlas V,975,DeepSpace,Kennedy Space Center,Scientific,496.76007589785786,1
+Atlas V,2032,GEO,Guiana Space Centre,Commercial,552.9017876778606,1
+Ariane 5,5052,GEO,Guiana Space Centre,Commercial,1105.7311861377636,1
+Falcon 9,6548,MEO,Kennedy Space Center,Commercial,884.2741829628192,1
+Atlas V,5436,MEO,Kennedy Space Center,Commercial,713.4339660869373,1
+Atlas V,3422,GEO,Guiana Space Centre,Commercial,737.3504171892545,1
+Atlas V,1127,SSO,Vandenberg Space Force Base,Surveillance,352.7689371547003,1
+Ariane 5,4746,GEO,Guiana Space Centre,Commercial,1081.7197677531817,0
+Falcon 9,2633,LEO,Kennedy Space Center,Surveillance,535.8997717735715,1
+Atlas V,3869,LEO,Kennedy Space Center,Commercial,493.9790879618899,1
+Falcon 9,4975,MEO,Guiana Space Centre,Scientific,779.4480940627568,1
+PSLV,1204,LEO,Vandenberg Space Force Base,Surveillance,269.6109406973051,1
+Atlas V,1824,SSO,Vandenberg Space Force Base,Surveillance,392.4332757752243,1
+Atlas V,4728,GEO,Guiana Space Centre,Commercial,889.1967036715108,1
+PSLV,4023,DeepSpace,Mahia Peninsula,Scientific,1014.0015132439945,1
+Falcon 9,5758,GEO,Guiana Space Centre,Commercial,1117.1911535722718,1
+Atlas V,6204,GEO,Guiana Space Centre,Commercial,1082.6488122145352,1
+Atlas V,4165,DeepSpace,Guiana Space Centre,Scientific,1140.1090129659651,1
+Ariane 5,2241,GEO,Kennedy Space Center,Commercial,756.6346844466179,1
+Atlas V,4436,GEO,Guiana Space Centre,Commercial,859.5085861025211,1
+Atlas V,2689,LEO,Vandenberg Space Force Base,Surveillance,426.51404750652296,1
+Delta IV Heavy,2016,MEO,Guiana Space Centre,Scientific,842.0475697053065,1
+Ariane 5,5895,GEO,Guiana Space Centre,Commercial,1208.0185822407311,1
+Atlas V,2349,MEO,Guiana Space Centre,Commercial,474.2826704276113,1
+Atlas V,3628,GEO,Kennedy Space Center,Commercial,752.7627371595524,1
+PSLV,1154,LEO,Satish Dhawan Space Centre,Surveillance,254.68157703652844,1
+PSLV,1851,DeepSpace,Vandenberg Space Force Base,Scientific,577.0944514733955,1
+Ariane 5,4900,GEO,Kennedy Space Center,Commercial,1102.4325275816404,1
+PSLV,2304,MEO,Kennedy Space Center,Scientific,367.0842621007996,1
+Ariane 5,2980,GEO,Guiana Space Centre,Commercial,848.7849677454162,1
+Falcon 9,2589,GEO,Kennedy Space Center,Commercial,717.3717375838477,1
+Atlas V,2352,SSO,Vandenberg Space Force Base,Surveillance,421.48361234940967,1
+Falcon 9,4556,GEO,Guiana Space Centre,Commercial,971.6147630384426,1
+Falcon 9,4308,GEO,Guiana Space Centre,Commercial,931.0676707137005,1
+Falcon 9,3744,MEO,Satish Dhawan Space Centre,Scientific,685.7397131791244,1
+Falcon 9,1676,SSO,Vandenberg Space Force Base,Surveillance,487.37251117882965,1
+Ariane 5,5524,GEO,Guiana Space Centre,Commercial,1170.4277150639716,1
+PSLV,1386,SSO,Kennedy Space Center,Surveillance,267.2275725586203,1
+Falcon 9,2406,GEO,Kennedy Space Center,Commercial,694.7287927395952,1
+Falcon 9,1190,MEO,Vandenberg Space Force Base,Scientific,484.5608976196982,1
+Atlas V,2926,SSO,Satish Dhawan Space Centre,Surveillance,470.46167447460317,1
+Ariane 5,2964,GEO,Guiana Space Centre,Commercial,852.7461931745144,1
+PSLV,253,DeepSpace,Kennedy Space Center,Scientific,253.2188869132747,0
+Falcon 9,6019,GEO,Kennedy Space Center,Commercial,1144.9138760495412,1
+Atlas V,2603,GEO,Guiana Space Centre,Commercial,618.5666981032745,1
+PSLV,2726,SSO,Vandenberg Space Force Base,Surveillance,341.099991163515,1
+Delta IV Heavy,589,DeepSpace,Guiana Space Centre,Scientific,812.4892890949774,1
+PSLV,2340,SSO,Vandenberg Space Force Base,Surveillance,322.4925039296403,1
+Falcon 9,5113,GEO,Kennedy Space Center,Commercial,1043.4707152219414,1
+Falcon 9,6379,MEO,Guiana Space Centre,Commercial,884.1841842668159,1
+Falcon 9,2504,MEO,Guiana Space Centre,Commercial,590.7808223096065,1
+Falcon 9,1763,LEO,Vandenberg Space Force Base,Surveillance,481.11070880822587,1
+Atlas V,2316,DeepSpace,Mahia Peninsula,Scientific,761.3859783108325,1
+Falcon 9,4008,DeepSpace,Satish Dhawan Space Centre,Scientific,1193.867413864742,0
+PSLV,446,SSO,Vandenberg Space Force Base,Surveillance,230.56961563598963,1
+PSLV,4082,DeepSpace,Satish Dhawan Space Centre,Scientific,1023.9721038592778,1
+Falcon 9,4659,GEO,Guiana Space Centre,Commercial,989.7998258169475,1
+Falcon 9,901,DeepSpace,Mahia Peninsula,Scientific,587.4213308641741,1
+Ariane 5,3316,GEO,Guiana Space Centre,Commercial,903.6488651677108,1
+PSLV,1005,SSO,Kennedy Space Center,Surveillance,257.16523918283497,1
+Falcon 9,3365,LEO,Guiana Space Centre,Commercial,565.1312246744138,1
+Falcon 9,927,LEO,Vandenberg Space Force Base,Surveillance,451.23429514350335,1
+Atlas V,2678,SSO,Kennedy Space Center,Surveillance,455.20597446044945,1
+PSLV,3073,MEO,Vandenberg Space Force Base,Scientific,440.0941835062344,1
+Atlas V,4401,GEO,Kennedy Space Center,Commercial,849.7108461747288,1
+Falcon 9,2889,SSO,Vandenberg Space Force Base,Surveillance,559.1795115566525,1
+Atlas V,5248,LEO,Guiana Space Centre,Commercial,559.503691826896,1
+PSLV,1369,DeepSpace,Guiana Space Centre,Scientific,477.72387553684814,0
+Falcon 9,1947,SSO,Kennedy Space Center,Surveillance,506.19494129790843,1
+Ariane 5,3421,GEO,Kennedy Space Center,Commercial,902.3848315680036,1
+Falcon 9,1836,SSO,Vandenberg Space Force Base,Surveillance,499.3825090968996,1
+Atlas V,4409,LEO,Guiana Space Centre,Commercial,517.5581688040809,1
+Atlas V,3315,GEO,Kennedy Space Center,Commercial,719.7125213740094,1
+Ariane 5,4992,LEO,Kennedy Space Center,Commercial,726.2370001527958,1
+PSLV,4971,MEO,Guiana Space Centre,Scientific,567.589083104869,1
+Atlas V,2475,GEO,Guiana Space Centre,Commercial,619.0002569542229,1
+Atlas V,6936,LEO,Guiana Space Centre,Commercial,653.3182343841069,1
+Falcon 9,3935,LEO,Guiana Space Centre,Commercial,599.9210397722147,1
+Ariane 5,3583,MEO,Guiana Space Centre,Commercial,751.5984635374338,1
+Falcon 9,2205,SSO,Vandenberg Space Force Base,Surveillance,520.2178867155338,1
+Delta IV Heavy,4566,LEO,Vandenberg Space Force Base,Scientific,931.2517131610695,1
+PSLV,2479,SSO,Vandenberg Space Force Base,Surveillance,341.15559678689976,1
+Ariane 5,5359,MEO,Kennedy Space Center,Commercial,878.0802521190531,1
+Delta IV Heavy,1780,DeepSpace,Kennedy Space Center,Scientific,1055.4227926070246,1
+Falcon 9,2106,SSO,Vandenberg Space Force Base,Surveillance,511.437703155085,1
+Falcon 9,5640,LEO,Guiana Space Centre,Commercial,681.7885548419881,1
+Atlas V,3064,GEO,Kennedy Space Center,Commercial,684.4006166954285,1
+Ariane 5,3094,GEO,Kennedy Space Center,Commercial,868.8062281429252,1
+Delta IV Heavy,2752,DeepSpace,Vandenberg Space Force Base,Scientific,1258.5942126596449,1
+Falcon 9,4505,GEO,Kennedy Space Center,Commercial,971.0749486280507,1
+Atlas V,2224,LEO,Vandenberg Space Force Base,Surveillance,404.87800467221314,1
+Atlas V,2374,GEO,Kennedy Space Center,Commercial,605.4671979143441,1
+Delta IV Heavy,3729,DeepSpace,Vandenberg Space Force Base,Scientific,1437.874731193024,1
+Atlas V,1595,LEO,Kennedy Space Center,Surveillance,376.52951506363223,1
+Falcon 9,2454,LEO,Vandenberg Space Force Base,Surveillance,518.3103804766401,1
+Ariane 5,4469,GEO,Kennedy Space Center,Commercial,1048.132973898304,1
+Atlas V,533,SSO,Kennedy Space Center,Surveillance,331.4239963730784,1
+Ariane 5,2234,MEO,Guiana Space Centre,Commercial,643.0924590600574,1
+PSLV,956,LEO,Guiana Space Centre,Scientific,250.09524035106932,1
+Atlas V,2733,MEO,Guiana Space Centre,Commercial,501.48816612109215,1
+Falcon 9,6992,LEO,Guiana Space Centre,Commercial,756.7640842477032,1
+Atlas V,4316,GEO,Kennedy Space Center,Commercial,833.879547312341,1
+Falcon 9,457,SSO,Vandenberg Space Force Base,Surveillance,434.90081786799743,1
+Atlas V,1475,SSO,Vandenberg Space Force Base,Surveillance,377.1746637571373,1
+Atlas V,3244,GEO,Kennedy Space Center,Commercial,706.661981278736,1
+Atlas V,320,LEO,Kennedy Space Center,Surveillance,318.82528749449943,1
+Atlas V,4019,GEO,Guiana Space Centre,Commercial,793.3479248293689,1
+PSLV,430,SSO,Kennedy Space Center,Surveillance,228.48380095464003,1
+Falcon 9,2859,MEO,Guiana Space Centre,Commercial,610.4030408685062,1
+Atlas V,2195,MEO,Kennedy Space Center,Commercial,466.9667024084398,1
+PSLV,2438,LEO,Vandenberg Space Force Base,Surveillance,326.30661399665456,1
+Atlas V,3081,MEO,Kennedy Space Center,Scientific,526.3828692662222,1
+Atlas V,6930,GEO,Guiana Space Centre,Commercial,1173.6048646663867,1
+Falcon 9,892,SSO,Satish Dhawan Space Centre,Surveillance,449.6948893218584,1
+Falcon 9,1400,SSO,Vandenberg Space Force Base,Surveillance,480.80968557019105,1
+Falcon 9,334,SSO,Vandenberg Space Force Base,Surveillance,410.24705391472867,1
+Atlas V,2227,SSO,Vandenberg Space Force Base,Surveillance,414.4290328934698,1
+Delta IV Heavy,730,MEO,Kennedy Space Center,Scientific,746.7728035584914,1
+Falcon 9,3829,LEO,Guiana Space Centre,Scientific,599.4446536650091,1
+Atlas V,6284,GEO,Guiana Space Centre,Commercial,1091.1598699908266,1
+Atlas V,1194,SSO,Vandenberg Space Force Base,Surveillance,371.5773739269913,1
+PSLV,3616,LEO,Satish Dhawan Space Centre,Scientific,379.62041904732166,1
+Atlas V,761,DeepSpace,Kennedy Space Center,Scientific,458.44100160248144,1
+Atlas V,2109,GEO,Guiana Space Centre,Commercial,561.3621027668925,1
+Ariane 5,6178,GEO,Kennedy Space Center,Commercial,1251.7818540818232,1
+Falcon 9,3240,MEO,Kennedy Space Center,Commercial,644.6647892364191,1
+Atlas V,4697,GEO,Kennedy Space Center,Commercial,890.8899425685552,1
+Atlas V,1061,LEO,Vandenberg Space Force Base,Surveillance,347.3633372123192,1
+Ariane 5,5950,GEO,Guiana Space Centre,Commercial,1221.106621370356,0
+Ariane 5,5777,LEO,Guiana Space Centre,Commercial,774.8873830873164,1
+PSLV,4795,LEO,Guiana Space Centre,Scientific,448.4639168632743,1
+Ariane 5,3196,LEO,Guiana Space Centre,Commercial,645.0960159527176,1
+Falcon 9,2113,SSO,Kennedy Space Center,Surveillance,509.7628696884135,1
+Atlas V,3930,MEO,Kennedy Space Center,Commercial,596.2435555383361,1
+Ariane 5,5565,GEO,Guiana Space Centre,Commercial,1180.129223633559,1
+PSLV,148,DeepSpace,Mahia Peninsula,Scientific,229.80081763315397,1
+Ariane 5,2941,GEO,Guiana Space Centre,Commercial,844.4333258605121,1
+Atlas V,1652,DeepSpace,Vandenberg Space Force Base,Scientific,626.9524784693322,1
+Ariane 5,2751,GEO,Kennedy Space Center,Commercial,820.0518757492032,1
+PSLV,220,LEO,Mahia Peninsula,Scientific,219.48068340330425,1
+PSLV,2729,SSO,Vandenberg Space Force Base,Surveillance,348.2415476898924,1
+Falcon 9,4773,GEO,Kennedy Space Center,Commercial,997.5373368770088,1
+Falcon 9,3886,GEO,Guiana Space Centre,Commercial,888.7917656316424,1
+Falcon 9,5825,GEO,Guiana Space Centre,Commercial,1135.0722756642308,1
+Atlas V,3617,MEO,Mahia Peninsula,Scientific,565.981667012283,1
+Atlas V,4785,GEO,Kennedy Space Center,Commercial,905.8476275746029,1
+Falcon 9,5515,GEO,Guiana Space Centre,Commercial,1091.6089115476198,0
+Atlas V,1340,LEO,Vandenberg Space Force Base,Surveillance,360.2042952343491,1
+PSLV,803,LEO,Satish Dhawan Space Centre,Surveillance,240.71314820556677,1
+Falcon 9,1451,SSO,Kennedy Space Center,Surveillance,488.26284682819926,1
+Delta IV Heavy,2663,LEO,Mahia Peninsula,Scientific,841.7630868498418,1
+Ariane 5,3305,LEO,Guiana Space Centre,Commercial,652.5677582319686,1
+Falcon 9,6357,GEO,Kennedy Space Center,Commercial,1187.993928945868,1
+Atlas V,1069,MEO,Kennedy Space Center,Scientific,386.62915715810465,1
+Ariane 5,3385,LEO,Kennedy Space Center,Commercial,643.1510792060103,1
+Atlas V,541,LEO,Kennedy Space Center,Surveillance,318.3926612089946,1
+Falcon 9,4470,GEO,Kennedy Space Center,Commercial,960.6899231891381,1
+Falcon 9,5879,MEO,Kennedy Space Center,Commercial,839.0423604379827,1
+Ariane 5,5563,LEO,Kennedy Space Center,Commercial,755.373289771998,1
+Falcon 9,2579,LEO,Kennedy Space Center,Surveillance,524.5637934307316,1
+Falcon 9,5219,GEO,Guiana Space Centre,Commercial,1059.4182045698194,1
+PSLV,4400,DeepSpace,Guiana Space Centre,Scientific,1086.0413227445133,1
+Atlas V,2787,SSO,Vandenberg Space Force Base,Surveillance,457.120552398964,1
+Falcon 9,3683,GEO,Kennedy Space Center,Commercial,857.2287874965104,1
+Atlas V,2686,LEO,Satish Dhawan Space Centre,Surveillance,435.1267968188866,1
+Atlas V,4577,LEO,Kennedy Space Center,Commercial,537.094307994407,1
+Ariane 5,2033,MEO,Kennedy Space Center,Commercial,635.5173497037465,1
+Falcon 9,3698,GEO,Guiana Space Centre,Commercial,865.694114263249,1
+Ariane 5,2528,GEO,Guiana Space Centre,Commercial,798.6005949035289,1
+Delta IV Heavy,1424,LEO,Kennedy Space Center,Scientific,773.1086848301333,1
+Atlas V,5226,GEO,Guiana Space Centre,Commercial,951.5518927849834,1
+Falcon 9,2351,SSO,Vandenberg Space Force Base,Surveillance,523.5877579827635,1
+Ariane 5,2581,GEO,Guiana Space Centre,Commercial,794.1821071570819,1
+Falcon 9,6403,GEO,Guiana Space Centre,Commercial,1207.16477463111,1
+Delta IV Heavy,1603,DeepSpace,Guiana Space Centre,Scientific,1019.6874987744854,1
+Ariane 5,2387,GEO,Guiana Space Centre,Commercial,785.8116341699096,1
+Ariane 5,4505,GEO,Guiana Space Centre,Commercial,1050.4105430928207,1
+Atlas V,908,SSO,Kennedy Space Center,Surveillance,351.5633950015604,1
+Falcon 9,4789,GEO,Kennedy Space Center,Commercial,1001.8896467631914,1
+Atlas V,6372,GEO,Kennedy Space Center,Commercial,1094.9368356593054,1
+Atlas V,1003,LEO,Vandenberg Space Force Base,Surveillance,355.7580545011434,1
+Delta IV Heavy,4951,DeepSpace,Vandenberg Space Force Base,Scientific,1690.8166890643643,1
+Ariane 5,6707,GEO,Kennedy Space Center,Commercial,1311.0792466093453,1
+PSLV,2249,LEO,Satish Dhawan Space Centre,Surveillance,315.9869216826695,1
+Falcon 9,2756,LEO,Guiana Space Centre,Commercial,531.8204232461416,1
+Delta IV Heavy,4291,DeepSpace,Vandenberg Space Force Base,Scientific,1568.1702638222316,1
+Atlas V,811,SSO,Vandenberg Space Force Base,Surveillance,347.41730535455275,0
+Ariane 5,4894,LEO,Kennedy Space Center,Commercial,719.5036495254892,1
+Ariane 5,6090,GEO,Kennedy Space Center,Commercial,1241.0339060980143,1
+PSLV,1920,LEO,Satish Dhawan Space Centre,Surveillance,299.66635878930947,1
+Atlas V,5943,GEO,Guiana Space Centre,Commercial,1041.36728464837,0
+Atlas V,5043,LEO,Kennedy Space Center,Commercial,558.7718734079623,1
+Atlas V,2473,GEO,Kennedy Space Center,Commercial,603.7472841743083,1
+Atlas V,5393,MEO,Guiana Space Centre,Commercial,709.6033299142032,1
+PSLV,503,DeepSpace,Kennedy Space Center,Scientific,297.95800974126695,1
+Atlas V,3880,GEO,Kennedy Space Center,Commercial,782.5374669213427,1
+Atlas V,743,MEO,Vandenberg Space Force Base,Scientific,355.6263877499516,0
+Atlas V,1365,LEO,Vandenberg Space Force Base,Surveillance,367.11622292264906,1
+Atlas V,6449,MEO,Guiana Space Centre,Commercial,780.6954635351935,1
+PSLV,2752,DeepSpace,Guiana Space Centre,Scientific,753.6552454832399,1
+Ariane 5,6630,GEO,Kennedy Space Center,Commercial,1299.4252371104128,1
+Ariane 5,6464,LEO,Guiana Space Centre,Commercial,805.2251551897396,1
+PSLV,2345,LEO,Vandenberg Space Force Base,Surveillance,319.8643163590433,1
+Atlas V,3283,GEO,Kennedy Space Center,Commercial,711.0248733043953,1
+Falcon 9,5691,LEO,Kennedy Space Center,Commercial,677.0670016804107,1
+Ariane 5,4438,MEO,Kennedy Space Center,Commercial,803.6424100205728,1
+Ariane 5,5531,GEO,Kennedy Space Center,Commercial,1166.9636547006132,1
+Ariane 5,5111,MEO,Guiana Space Centre,Commercial,856.4602390119717,1
+Falcon 9,2300,SSO,Vandenberg Space Force Base,Surveillance,528.563140722578,1
+Ariane 5,2859,GEO,Guiana Space Centre,Commercial,836.4054003746962,1
+Ariane 5,4220,GEO,Guiana Space Centre,Commercial,1009.7411825263597,1
+PSLV,2381,LEO,Vandenberg Space Force Base,Surveillance,313.02715766623527,1
+Falcon 9,2107,SSO,Kennedy Space Center,Surveillance,510.55955033663184,1
+Delta IV Heavy,2775,DeepSpace,Kennedy Space Center,Scientific,1251.5469218589592,1
+Ariane 5,6983,GEO,Guiana Space Centre,Commercial,1358.898789104229,0
+Delta IV Heavy,3421,LEO,Satish Dhawan Space Centre,Scientific,873.8840711831716,0
+Atlas V,1197,LEO,Vandenberg Space Force Base,Surveillance,358.29367736366953,1
+Ariane 5,2907,GEO,Guiana Space Centre,Commercial,847.1448716077809,1
+Ariane 5,3992,MEO,Guiana Space Centre,Commercial,776.9079908778544,1
+Atlas V,4371,GEO,Guiana Space Centre,Commercial,839.1123112228207,1
+Delta IV Heavy,4502,LEO,Satish Dhawan Space Centre,Scientific,924.9746617610272,1
+Delta IV Heavy,3244,MEO,Satish Dhawan Space Centre,Scientific,943.658659315045,1
+Atlas V,2146,DeepSpace,Kennedy Space Center,Scientific,734.2641936462819,1
+PSLV,468,SSO,Vandenberg Space Force Base,Surveillance,221.09993203998286,1
+Falcon 9,4492,MEO,Kennedy Space Center,Scientific,733.4962411212198,1
+Atlas V,5602,MEO,Kennedy Space Center,Commercial,722.5965242655478,1
+Atlas V,6303,GEO,Guiana Space Centre,Commercial,1093.4976228168782,1
+Falcon 9,2668,DeepSpace,Mahia Peninsula,Scientific,924.6430570221572,1
+Atlas V,286,MEO,Satish Dhawan Space Centre,Scientific,312.7531137897684,1
+Ariane 5,5267,MEO,Kennedy Space Center,Commercial,870.4624888754391,1
+Atlas V,2330,SSO,Vandenberg Space Force Base,Surveillance,436.72678118328713,0
+Atlas V,4733,DeepSpace,Mahia Peninsula,Scientific,1251.8540615200934,1
+Falcon 9,1812,MEO,Kennedy Space Center,Scientific,543.810674915438,1
+Atlas V,5734,LEO,Guiana Space Centre,Commercial,595.7133605664928,1
+Ariane 5,4653,LEO,Kennedy Space Center,Commercial,716.6463850930378,1
+Atlas V,2376,GEO,Guiana Space Centre,Commercial,598.8590654009558,1
+Falcon 9,3274,MEO,Kennedy Space Center,Commercial,644.414477247024,1
+Atlas V,407,LEO,Vandenberg Space Force Base,Surveillance,314.64346563956434,1
+Atlas V,1724,SSO,Vandenberg Space Force Base,Surveillance,388.6023493465062,1
+Falcon 9,2660,LEO,Vandenberg Space Force Base,Surveillance,539.5669979462449,1
+Falcon 9,1883,DeepSpace,Mahia Peninsula,Scientific,769.3191977994193,1
+Ariane 5,5600,GEO,Kennedy Space Center,Commercial,1180.107681759676,1
+Falcon 9,6472,GEO,Kennedy Space Center,Commercial,1208.3860107302864,1
+Falcon 9,968,SSO,Vandenberg Space Force Base,Surveillance,458.1347329502718,1
+Atlas V,695,DeepSpace,Guiana Space Centre,Scientific,446.8376779923813,1
+Atlas V,836,SSO,Vandenberg Space Force Base,Surveillance,339.0215382194883,1
+Atlas V,4450,GEO,Kennedy Space Center,Commercial,860.659163111158,1
+PSLV,2619,SSO,Vandenberg Space Force Base,Surveillance,349.6530698947847,1
+Atlas V,6852,GEO,Guiana Space Centre,Commercial,1156.3483663265758,1
+PSLV,1344,LEO,Vandenberg Space Force Base,Surveillance,272.74452939779735,1
+Falcon 9,3181,GEO,Guiana Space Centre,Commercial,796.8041728694825,1
+Atlas V,6278,MEO,Guiana Space Centre,Commercial,779.9439909776175,1
+Atlas V,3992,MEO,Guiana Space Centre,Commercial,598.1894840842291,1
+Atlas V,2944,GEO,Guiana Space Centre,Commercial,670.2041765764957,1
+Falcon 9,2761,SSO,Satish Dhawan Space Centre,Surveillance,548.6316023676501,1
+Falcon 9,915,SSO,Vandenberg Space Force Base,Surveillance,458.102589753598,1
+Atlas V,3193,GEO,Guiana Space Centre,Commercial,704.1662347605563,1
+Ariane 5,2559,MEO,Kennedy Space Center,Commercial,673.5238243693295,1
+Falcon 9,716,LEO,Satish Dhawan Space Centre,Surveillance,436.9348915149295,1
+Falcon 9,5203,MEO,Kennedy Space Center,Commercial,788.5470579789909,0
+Ariane 5,3816,LEO,Kennedy Space Center,Commercial,660.9659292034024,1
+Atlas V,1185,DeepSpace,Satish Dhawan Space Centre,Scientific,535.2765778380547,1
+Atlas V,4527,GEO,Kennedy Space Center,Commercial,867.7833641695486,0
+Atlas V,4811,GEO,Guiana Space Centre,Commercial,902.9095560578651,1
+Ariane 5,2284,GEO,Guiana Space Centre,Commercial,762.0623787996071,1
+Atlas V,2906,LEO,Kennedy Space Center,Commercial,444.29665956162444,1
+Falcon 9,2403,MEO,Kennedy Space Center,Commercial,575.4140934286644,1
+Falcon 9,1112,SSO,Vandenberg Space Force Base,Surveillance,452.0607133498466,1
+Atlas V,4554,MEO,Kennedy Space Center,Commercial,636.8321106211409,1
+Atlas V,6233,GEO,Kennedy Space Center,Commercial,1073.7191190779304,1
+Falcon 9,6339,GEO,Kennedy Space Center,Commercial,1185.1273824222274,1
+Atlas V,2187,LEO,Vandenberg Space Force Base,Surveillance,403.47557768624677,1
+Atlas V,988,LEO,Satish Dhawan Space Centre,Surveillance,348.886415758197,1
+Atlas V,2574,LEO,Vandenberg Space Force Base,Surveillance,438.5273727974527,1
+Atlas V,3345,GEO,Kennedy Space Center,Commercial,721.6508530303009,1
+Atlas V,2353,GEO,Kennedy Space Center,Commercial,599.138041532451,1
+Delta IV Heavy,957,DeepSpace,Guiana Space Centre,Scientific,882.9282222949802,1
+Atlas V,5967,GEO,Guiana Space Centre,Commercial,1049.3416883645802,1
+Atlas V,3122,GEO,Guiana Space Centre,Commercial,691.5385911204683,1
+Ariane 5,6358,GEO,Kennedy Space Center,Commercial,1274.9007482622662,1
+Ariane 5,4175,LEO,Kennedy Space Center,Commercial,696.1233319934736,1
+PSLV,1990,SSO,Vandenberg Space Force Base,Surveillance,316.88012583877907,1
+Delta IV Heavy,2956,DeepSpace,Vandenberg Space Force Base,Scientific,1294.2354747276602,0
+Ariane 5,5826,LEO,Kennedy Space Center,Commercial,765.3516853963505,1
+PSLV,890,SSO,Vandenberg Space Force Base,Surveillance,251.46706609292394,1
+Falcon 9,2319,SSO,Vandenberg Space Force Base,Surveillance,531.6188961240206,1
+Ariane 5,4065,MEO,Kennedy Space Center,Commercial,776.1898020144465,1
+Atlas V,4074,MEO,Guiana Space Centre,Commercial,614.6344365167746,0
+Ariane 5,4071,GEO,Guiana Space Centre,Commercial,988.4788136310076,1
+Falcon 9,5754,GEO,Guiana Space Centre,Commercial,1112.663002033648,1
+Atlas V,2861,LEO,Vandenberg Space Force Base,Surveillance,442.1594828106013,1
+Ariane 5,6922,LEO,Guiana Space Centre,Commercial,826.4584845509441,1
+Atlas V,1127,SSO,Vandenberg Space Force Base,Surveillance,354.59936238078365,1
+Atlas V,5617,GEO,Guiana Space Centre,Commercial,1000.5282794011388,1
+PSLV,1344,DeepSpace,Vandenberg Space Force Base,Scientific,478.1004915272879,1
+PSLV,3701,DeepSpace,Kennedy Space Center,Scientific,938.357095519391,1
+Atlas V,4437,LEO,Guiana Space Centre,Commercial,531.7647782238674,1
+Atlas V,633,LEO,Vandenberg Space Force Base,Surveillance,324.86765259428836,1
+Ariane 5,5586,GEO,Kennedy Space Center,Commercial,1180.6914404155373,1
+Falcon 9,5238,MEO,Kennedy Space Center,Commercial,796.9195996222078,1
+Atlas V,2372,MEO,Guiana Space Centre,Commercial,471.2075073944855,1
+Falcon 9,4334,GEO,Guiana Space Centre,Commercial,948.1470307232355,1
+Ariane 5,6708,MEO,Guiana Space Centre,Commercial,979.4523313757343,1
+Atlas V,5508,GEO,Guiana Space Centre,Commercial,981.8857305186801,1
+Falcon 9,4686,MEO,Kennedy Space Center,Commercial,753.5967517417522,1
+PSLV,2710,MEO,Satish Dhawan Space Centre,Scientific,412.26188367420485,1
+Falcon 9,2448,MEO,Kennedy Space Center,Scientific,582.6173024169163,1
+Ariane 5,4300,MEO,Guiana Space Centre,Commercial,806.8112215547114,1
+PSLV,667,LEO,Mahia Peninsula,Scientific,243.0119133824083,1
+Atlas V,6936,GEO,Kennedy Space Center,Commercial,1163.0649865807059,1
+Falcon 9,2384,GEO,Guiana Space Centre,Commercial,690.4702821133825,1
+Falcon 9,4537,DeepSpace,Guiana Space Centre,Scientific,1308.5099268789245,1
+Falcon 9,403,SSO,Kennedy Space Center,Surveillance,421.2798664511831,1
+Falcon 9,4000,GEO,Guiana Space Centre,Commercial,900.8990740336294,1
+Ariane 5,6650,MEO,Guiana Space Centre,Commercial,984.5794390926202,1
+Ariane 5,6133,LEO,Kennedy Space Center,Commercial,791.6622076212657,1
+Falcon 9,5897,MEO,Kennedy Space Center,Commercial,835.4359462226442,1
+PSLV,1348,SSO,Kennedy Space Center,Surveillance,284.0796517745067,1
+Falcon 9,3675,GEO,Guiana Space Centre,Commercial,857.4080545795973,1
+Atlas V,865,DeepSpace,Guiana Space Centre,Scientific,474.7592098149762,1
+Atlas V,2290,DeepSpace,Guiana Space Centre,Scientific,764.5251566070285,1
+Ariane 5,4428,MEO,Kennedy Space Center,Commercial,811.8913762970024,1
+Delta IV Heavy,3349,DeepSpace,Kennedy Space Center,Scientific,1375.0348290996876,1
+Ariane 5,2940,GEO,Kennedy Space Center,Commercial,846.5730248943994,1
+PSLV,1150,DeepSpace,Satish Dhawan Space Centre,Scientific,426.51847325314975,1
+Falcon 9,2440,GEO,Kennedy Space Center,Commercial,713.1804270805621,1
+Atlas V,2834,MEO,Kennedy Space Center,Commercial,511.8857405363305,1
+Falcon 9,4099,MEO,Guiana Space Centre,Scientific,714.8039979860259,1
+Atlas V,2873,SSO,Vandenberg Space Force Base,Surveillance,453.4345889356725,1
+Delta IV Heavy,3267,DeepSpace,Guiana Space Centre,Scientific,1353.9237231527557,1
+Falcon 9,6453,GEO,Kennedy Space Center,Commercial,1203.3886227020625,1
+Falcon 9,4086,MEO,Kennedy Space Center,Commercial,702.8475019192764,1
+Atlas V,2860,GEO,Guiana Space Centre,Commercial,664.8980487939639,1
+Ariane 5,4243,GEO,Kennedy Space Center,Commercial,1014.3472187868888,1
+PSLV,2003,LEO,Satish Dhawan Space Centre,Surveillance,303.0580531935454,1
+Atlas V,6554,GEO,Guiana Space Centre,Commercial,1127.0219893021185,1
+Delta IV Heavy,392,MEO,Kennedy Space Center,Scientific,728.2697816522108,0
+PSLV,1807,LEO,Satish Dhawan Space Centre,Surveillance,282.6128215891558,1
+Atlas V,4426,MEO,Kennedy Space Center,Scientific,631.6263900278573,1
+Atlas V,2930,LEO,Satish Dhawan Space Centre,Surveillance,454.27850215288294,1
+Falcon 9,475,SSO,Vandenberg Space Force Base,Surveillance,431.9252517727466,0
+Ariane 5,6924,GEO,Kennedy Space Center,Commercial,1354.309210298177,1
+Ariane 5,5156,GEO,Guiana Space Centre,Commercial,1128.2286381144281,1
+Atlas V,1655,LEO,Guiana Space Centre,Scientific,388.4478241390434,1
+Falcon 9,282,LEO,Guiana Space Centre,Scientific,422.9210998760285,1
+Falcon 9,6790,MEO,Kennedy Space Center,Commercial,915.7363504864215,1
+Atlas V,2163,MEO,Guiana Space Centre,Commercial,462.7860721456337,1
+Falcon 9,2181,SSO,Kennedy Space Center,Surveillance,519.8078528424088,1
+Falcon 9,1413,LEO,Guiana Space Centre,Scientific,463.11966454787273,1
+Falcon 9,2777,SSO,Vandenberg Space Force Base,Surveillance,548.9952677960877,1
+Atlas V,1584,DeepSpace,Mahia Peninsula,Scientific,611.9789263268931,1
+PSLV,1764,DeepSpace,Mahia Peninsula,Scientific,560.6531717629697,1
+Atlas V,2565,GEO,Kennedy Space Center,Commercial,614.6065814695708,1
+Atlas V,4732,LEO,Guiana Space Centre,Commercial,542.5957514119408,1
+Falcon 9,1414,SSO,Satish Dhawan Space Centre,Surveillance,483.03430204062363,1
+Ariane 5,6582,LEO,Guiana Space Centre,Commercial,802.5696892405402,1
+Ariane 5,4118,GEO,Guiana Space Centre,Commercial,1000.4210951681011,1
+Falcon 9,3855,MEO,Guiana Space Centre,Commercial,692.4266743796641,1
+Falcon 9,2927,MEO,Vandenberg Space Force Base,Scientific,625.6455449187517,1
+Falcon 9,608,SSO,Vandenberg Space Force Base,Surveillance,425.3668473363328,1
+Atlas V,5361,GEO,Kennedy Space Center,Commercial,968.7901985790791,1
+Falcon 9,2845,GEO,Kennedy Space Center,Commercial,754.3079489596921,1
+Falcon 9,2529,SSO,Vandenberg Space Force Base,Surveillance,534.0230306922084,1
+Falcon 9,2808,GEO,Guiana Space Centre,Commercial,742.3045790146269,1
+Atlas V,2155,GEO,Kennedy Space Center,Commercial,573.4347906475444,1
+Atlas V,561,LEO,Vandenberg Space Force Base,Surveillance,322.29373288846267,1
+Ariane 5,4265,GEO,Guiana Space Centre,Commercial,1009.0441441661706,1
+Falcon 9,1807,SSO,Vandenberg Space Force Base,Surveillance,508.2463301749457,1
+Falcon 9,5571,GEO,Kennedy Space Center,Commercial,1091.3471320613476,1
+Atlas V,2653,LEO,Kennedy Space Center,Commercial,436.40647930207473,1
+Ariane 5,4304,GEO,Kennedy Space Center,Commercial,1018.1758128849718,1
+Atlas V,1437,SSO,Satish Dhawan Space Centre,Surveillance,380.07150560397855,1
+Atlas V,3079,LEO,Guiana Space Centre,Commercial,447.9466754009125,1
+Atlas V,911,SSO,Kennedy Space Center,Surveillance,341.653594536582,1
+Falcon 9,1737,SSO,Kennedy Space Center,Surveillance,490.25895353940524,1
+Ariane 5,4459,GEO,Kennedy Space Center,Commercial,1030.9658424616525,1
+Falcon 9,3338,GEO,Kennedy Space Center,Commercial,821.2973179606188,1
+Ariane 5,4483,MEO,Kennedy Space Center,Commercial,817.5796509979883,1
+Falcon 9,2448,SSO,Kennedy Space Center,Surveillance,540.2450586896816,1
+Atlas V,2852,DeepSpace,Guiana Space Centre,Scientific,874.1724053014631,0
+PSLV,2729,SSO,Vandenberg Space Force Base,Surveillance,345.74392503853176,1
+Atlas V,4459,GEO,Guiana Space Centre,Commercial,861.3017569259009,1
+Ariane 5,2200,GEO,Kennedy Space Center,Commercial,746.7720717022718,1
+Ariane 5,6199,GEO,Guiana Space Centre,Commercial,1263.6040758481668,0
+PSLV,4753,DeepSpace,Mahia Peninsula,Scientific,1154.458450906862,1
+Atlas V,3931,MEO,Kennedy Space Center,Commercial,591.7601382533077,1
+Atlas V,5999,LEO,Kennedy Space Center,Commercial,597.7596440480478,1
+PSLV,4681,DeepSpace,Kennedy Space Center,Scientific,1132.369339939372,1
+Delta IV Heavy,4390,MEO,Kennedy Space Center,Scientific,1027.0189447604002,1
+Atlas V,2927,SSO,Satish Dhawan Space Centre,Surveillance,470.0981321231352,1
+Falcon 9,3491,LEO,Guiana Space Centre,Commercial,571.4210817599555,1
+Falcon 9,2497,DeepSpace,Satish Dhawan Space Centre,Scientific,905.423656549254,1
+Falcon 9,4428,DeepSpace,Kennedy Space Center,Scientific,1295.4307817973493,1
+Delta IV Heavy,4925,DeepSpace,Mahia Peninsula,Scientific,1690.650110682712,1
+Falcon 9,2820,GEO,Kennedy Space Center,Commercial,754.998806586996,1
+Atlas V,903,SSO,Vandenberg Space Force Base,Surveillance,345.52983597753246,1
+Atlas V,4801,DeepSpace,Kennedy Space Center,Scientific,1260.5927939309229,1
+Atlas V,736,LEO,Kennedy Space Center,Surveillance,331.07219590701834,1
+Falcon 9,3290,MEO,Mahia Peninsula,Scientific,652.7896420290779,1
