@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #05070f;
+  --foreground: #f8fafc;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', sans-serif;
+}
+
+.font-orbitron {
+  font-family: var(--font-orbitron), 'Orbitron', 'Inter', sans-serif;
+}
+
+
+.glow-text-surveillance {
+  text-shadow: 0 0 10px rgba(244, 63, 94, 0.8), 0 0 20px rgba(244, 63, 94, 0.5), 0 0 40px rgba(244, 63, 94, 0.3);
+  color: #f43f5e; /* rose-500 */
+}
+
+.glow-text-commercial {
+  text-shadow: 0 0 10px rgba(56, 189, 248, 0.8), 0 0 20px rgba(56, 189, 248, 0.5), 0 0 40px rgba(56, 189, 248, 0.3);
+  color: #38bdf8; /* sky-400 */
+}
+
+.glow-text-scientific {
+  text-shadow: 0 0 10px rgba(16, 185, 129, 0.8), 0 0 20px rgba(16, 185, 129, 0.5), 0 0 40px rgba(16, 185, 129, 0.3);
+  color: #10b981; /* emerald-500 */
+}
+
+.cyber-panel {
+  background-color: #0B0F19;
+  border: 1px solid #1e293b;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.cyber-input {
+  background-color: #060913;
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+  color: #e2e8f0;
+}
+
+.cyber-input:focus {
+  border-color: #00e5ff;
+  outline: none;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background); 
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b; 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155; 
+}
